@@ -1,0 +1,4 @@
+# Contains your Daikin refresh token - never commit
+daikin_onecta_state.json
+__pycache__/
+*.pyc
